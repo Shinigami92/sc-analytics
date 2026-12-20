@@ -1,0 +1,8 @@
+# Add this job under `scrape_configs:` in prometheus.yml.
+# Replace gaming-pc with the host name or IP address of the computer that runs the game and sc-analytics.
+scrape_configs:
+  - job_name: sc-analytics
+    scrape_interval: 5s
+    scrape_timeout: 4s
+    static_configs:
+      - targets: ["gaming-pc:9942"]
